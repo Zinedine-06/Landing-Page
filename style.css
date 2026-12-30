@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Commissioner:wght@100..900&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Nanum+Gothic&display=swap');
+body {
+    font-family: 'Commissioner', sans-serif;
+    margin: 0;
+    padding: 0;
+    color: white;
+}
+
+.header {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #1f2937;
+    height: 60px;
+    width: auto;
+    font-size: 15px;
+    gap: 400px;
+}
+
+.logo{
+    font-size: 24px;
+}
+
+.unorederedlist {
+    display: flex;
+    text-decoration: none;
+    list-style-type: none;
+    gap: 20px;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+    list-style-type: none;
+}
+
+.sheader {
+    background-color: #1f2937;
+    height: 400px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center; 
+    gap: 80px;
+}
+
+.placeholder {
+    width: 450px;
+    height: 150px;
+    border: none;
+    background-color: grey;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.buton {
+    width: fit-content;
+    font-weight: bold;
+    padding: 10px;
+    font-size: 20px;
+    background-color: rgb(0, 255, 238);
+    border-radius: 15px;
+}
+
+.rtext {
+    height: 75px;
+    width: 300px;
+
+}
+
+h1 {
+    font-size: 50px;
+    font-weight: bold;
+    width: 400px;
+}
