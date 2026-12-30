@@ -68,8 +68,34 @@ a {
 
 }
 
-h1 {
+.titre {
     font-size: 50px;
     font-weight: bold;
     width: 400px;
+}
+
+img {
+    width: 100px;
+    height: 100px;
+}
+
+.sub{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+
+.headerstitle {
+    color: black;
+    font-size: 50px;
+    font-weight: bolder;
+    text-align: center;
+    margin-bottom: 100px;
+}
+
+
+.info {
+    color: black;
+    width: 100px;
 }
